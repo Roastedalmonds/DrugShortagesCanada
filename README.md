@@ -42,13 +42,6 @@ cd dashboard
 npm run build
 ```
 
-## Deploy To GitHub Pages
-
-1. Push this repository to GitHub.
-2. In the repository settings, enable GitHub Pages with GitHub Actions as the source.
-3. Push to `main`, or run the `Deploy dashboard` workflow manually.
-
-The workflow builds `dashboard/` and uploads `dashboard/dist/`.
 
 ## Updating Data Locally
 
