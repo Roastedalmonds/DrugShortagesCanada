@@ -1,0 +1,20 @@
+{
+  "name": "drug-shortages-canada-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data": "python scripts/build_dashboard_data.py",
+    "dev": "npm run data && cross-env OBSERVABLE_TELEMETRY_DISABLE=true observable preview --host 127.0.0.1 --port 3000 --no-open",
+    "build": "npm run data && cross-env OBSERVABLE_TELEMETRY_DISABLE=true observable build",
+    "clean": "powershell -NoProfile -Command \"Remove-Item -Recurse -Force dist,src/.observablehq -ErrorAction SilentlyContinue\""
+  },
+  "dependencies": {
+    "@observablehq/framework": "^1.13.4",
+    "@observablehq/plot": "^0.6.17",
+    "d3": "^7.9.0"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
+  }
+}

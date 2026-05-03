@@ -1,0 +1,27 @@
+# Secrets and local credential files
+.env
+*.env
+api-cred.env
+API-Current.env
+!*.example.env
+
+# Local API exports and generated documentation workbooks
+/data/
+/outputs/
+
+# Dependencies, caches, and build output
+node_modules/
+/dashboard/node_modules/
+/dashboard/dist/
+/dashboard/src/.observablehq/
+__pycache__/
+*.py[cod]
+
+# Local preview logs
+*.log
+/dashboard/dev-server*.log
+/dashboard/dev-server*.err.log
+
+# Accidental root Observable scaffold leftovers
+/src/
+/scripts/
